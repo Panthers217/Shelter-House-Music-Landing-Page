@@ -101,14 +101,14 @@ const VideoShowcase = () => {
             <video
               ref={videoRef}
               className="w-full aspect-video object-cover"
-              poster="https://shelterhousemusic.com/ministry/assets/shm-fb-cover.png"
+              poster="/ministry/assets/shm-fb-cover.png"
               onPlay={() => setIsPlaying(true)}
               onPause={() => setIsPlaying(false)}
               onTimeUpdate={handleTimeUpdate}
               onLoadedMetadata={handleLoadedMetadata}
             >
-              <source src="https://shelterhousemusic.com/ministry/assets/shelter-house-promo.mp4" />
-              <source src="https://shelterhousemusic.com/ministry/assets/shelter-house-promo.webm" type="video/webm" />
+              <source src="/ministry/assets/shelter-house-promo.mp4" />
+              <source src="/ministry/assets/shelter-house-promo.webm" type="video/webm" />
               Your browser does not support the video tag.
             </video>
 
